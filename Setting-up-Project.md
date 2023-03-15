@@ -1,7 +1,7 @@
 ## Create Project
 
    ```bash
-   npx create-vite-app [PROJECT-NAME] --template vue-ts
+   npx create-vite-app [PROJECT-NAME] --template vue
    ```
 
 ## Setup Project structure
@@ -16,9 +16,9 @@
      ```
 
    - Create `router` directory in `src`
-   - Create `index.ts` file in `router` directory
+   - Create `index.js` file in `router` directory
 
-     ```ts
+     ```js
      import { createRouter, createWebHistory } from "vue-router";
 
      //Pages imports
@@ -38,7 +38,7 @@
      export default router;
      ```
 
-   - in `main.ts` add router to app
+   - in `main.js` add router to app
 
      ```ts
      import { createApp } from "vue";
