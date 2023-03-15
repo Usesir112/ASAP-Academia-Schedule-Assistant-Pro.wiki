@@ -1,12 +1,10 @@
-## Setting up Project
-
-1. Create Project
+## Create Project
 
    ```bash
    npx create-vite-app [PROJECT-NAME] --template vue-ts
    ```
 
-2. Setup Project structure
+## Setup Project structure
 
    - Create `views` directory in `src`
    - Create `HomeView.vue` file in `views` directory
